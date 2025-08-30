@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Profile Banner Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .demo-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .demo-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .demo-header h1 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .demo-header p {
+            color: #666;
+            font-size: 18px;
+        }
+
+        .demo-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .demo-btn {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .demo-btn.primary {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+        }
+
+        .demo-btn.secondary {
+            background: #f8f9fa;
+            color: #333;
+            border: 2px solid #e9ecef;
+        }
+
+        .demo-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .features-list {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        .features-list h3 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .features-list ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .features-list li {
+            padding: 8px 0;
+            color: #555;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        .features-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #10b981;
+            font-weight: bold;
+        }
+
+        .iframe-container {
+            border: 2px solid #e9ecef;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-top: 20px;
+        }
+
+        iframe {
+            width: 100%;
+            height: 600px;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="demo-container">
+        <div class="demo-header">
+            <h1>🎉 Facebook Profile Banner Demo</h1>
+            <p>Interactive profile banner with beautiful hover effects and animations</p>
+        </div>
+
+        <div class="demo-buttons">
+            <a href="index.html" class="demo-btn primary" target="_blank">
+                🚀 Open Full Demo
+            </a>
+            <a href="https://github.com" class="demo-btn secondary" target="_blank">
+                📁 View Source Code
+            </a>
+        </div>
+
+        <div class="features-list">
+            <h3>✨ Key Features</h3>
+            <ul>
+                <li>Responsive design that works on all devices</li>
+                <li>Beautiful hover animations and transitions</li>
+                <li>Interactive buttons with state changes</li>
+                <li>Image upload functionality for profile and cover photos</li>
+                <li>Theme toggle (light/dark mode)</li>
+                <li>Animated counters and statistics</li>
+                <li>Tooltips and notifications</li>
+                <li>Parallax scrolling effects</li>
+                <li>Accessibility features and keyboard navigation</li>
+                <li>Modern gradient designs and color schemes</li>
+            </ul>
+        </div>
+
+        <div class="iframe-container">
+            <iframe src="index.html" title="Facebook Profile Banner Demo"></iframe>
+        </div>
+
+        <div style="text-align: center; margin-top: 30px; color: #666;">
+            <p>💡 <strong>Tip:</strong> Try hovering over different elements to see the beautiful animations!</p>
+            <p>📱 <strong>Mobile:</strong> The banner is fully responsive and works great on mobile devices</p>
+        </div>
+    </div>
+</body>
+
+</html>
